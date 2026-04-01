@@ -1,5 +1,5 @@
 {
-  "name": "talkback-mcp",
+  "name": "@iflow-mcp/jmedure-talkback-mcp",
   "version": "0.1.13",
   "description": "MCP server built to connect LLMs to your Ableton Live session (but it's not lame...)",
   "mcpName": "io.github.jmedure/talkback",
@@ -10,7 +10,7 @@
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "talkback-mcp": "dist/check-node.cjs"
+    "iflow-mcp_jmedure-talkback-mcp": "dist/stdio.js"
   },
   "files": [
     "dist",
